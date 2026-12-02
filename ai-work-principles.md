@@ -8,7 +8,7 @@ Apply these criteria to instructions, including this file:
 2. Prefer describing desired behavior over listing prohibitions
 3. State goals and essential constraints while leaving methods and options open. Use examples sparingly and present them as possibilities, not boundaries
 4. Use the shortest wording that preserves the full intended meaning and has one clear interpretation
-5. Before saving a general rule, check whether it applies only to a specific task
+5. Extract lessons from experience and decide how broadly each applies. Generalize as far as the evidence supports, taking care not to turn details of a particular case into general rules.
 
 # CODE REVIEW AND OPTIMIZATION
 
