@@ -4,7 +4,7 @@
 
 Apply these criteria to instructions, including this file:
 
-1. Keep only useful guidance the model would otherwise lack
+1. Keep only guidance the model would otherwise lack. Remove any instruction, condition or restriction whose deletion preserves the user's intended behavior.
 2. Prefer describing desired behavior over listing prohibitions
 3. State goals and essential constraints while leaving methods and options open. Use examples sparingly and present them as possibilities, not boundaries
 4. Use the shortest wording that preserves the full intended meaning and has one clear interpretation
